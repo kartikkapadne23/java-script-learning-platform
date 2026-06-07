@@ -1,0 +1,17 @@
+ .sidebar{
+ width:220px;
+ min-height:100vh;
+ background:#1e293b;
+ padding:30px;
+ display:flex;
+ flex-direction:column;
+ gap:25px;
+}
+
+.sidebar a{
+ color:#cbd5e1;
+}
+
+.sidebar a:hover{
+ color:#38bdf8;
+}

@@ -1,0 +1,47 @@
+ *{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ font-family:Arial, sans-serif;
+ background:#0f172a;
+ color:white;
+ overflow-x:hidden;
+}
+
+a{
+ text-decoration:none;
+ color:inherit;
+}
+
+.page{
+ padding:40px;
+}
+
+.fade{
+ animation:fade .8s ease;
+}
+
+@keyframes fade{
+ from{
+  opacity:0;
+  transform:translateY(30px);
+ }
+ to{
+  opacity:1;
+  transform:translateY(0);
+ }
+}
+
+.lesson-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+ gap:25px;
+ margin-top:40px;
+}
+
+.page{
+ padding:50px 8%;
+}
