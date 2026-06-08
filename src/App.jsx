@@ -6,6 +6,7 @@ import TopicDetails from "./pages/TopicDetails";
 import Quiz from "./pages/Quiz";
 import Playground from "./pages/Playground";
 import Dashboard from "./pages/Dashboard";
+import Certificates from "./pages/Certificates";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           path="/"
           element={<Home />}
         />
+
 
         <Route
           path="/dashboard"
@@ -42,6 +44,11 @@ function App() {
           path="/playground"
           element={<Playground />}
         />
+        
+        <Route
+  path="/certificates"
+  element={<Certificates />}
+/>
 
         {/* 404 Page */}
         <Route

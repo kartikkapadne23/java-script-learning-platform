@@ -75,25 +75,37 @@ box-shadow:
 
 @media(max-width:850px){
 
+.navbar{
+  flex-direction:column;
+  gap:15px;
+  padding:15px 5%;
+}
+
 .links{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+}
 
-display:none;
-
+.links a{
+  font-size:16px;
 }
 
 .nav-btn{
-
-padding:10px 18px;
-
+  width:100%;
+  max-width:250px;
 }
 
 .brand{
-
-font-size:24px;
-
+  font-size:24px;
 }
 
 }
+
+
+
+
 
 .links a.active{
   color:#38bdf8;

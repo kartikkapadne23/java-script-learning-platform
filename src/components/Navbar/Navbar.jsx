@@ -2,6 +2,7 @@
 import { FaCode } from "react-icons/fa";
 import { NavLink, useNavigate } from "react-router-dom";
 
+
 export default function Navbar() {
 
   const navigate = useNavigate();
@@ -38,6 +39,10 @@ export default function Navbar() {
 
         <NavLink to="/dashboard">
           Dashboard
+        </NavLink>
+
+        <NavLink to="/certificates">
+        Certificate
         </NavLink>
 
       </div>
